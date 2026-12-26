@@ -1,0 +1,810 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  min-height: 100vh;
+  color: #49354b;
+  background:
+    radial-gradient(circle at 5% 5%, #ffe0d5, transparent 35%),
+    radial-gradient(circle at 95% 90%, #eadcf5, transparent 35%),
+    linear-gradient(135deg, #fff8f1, #f8eff5);
+}
+
+.app {
+  width: 92%;
+  max-width: 1050px;
+  margin: auto;
+  padding: 45px 0;
+}
+
+/* HEADER */
+
+header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+header h1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 39px;
+  font-weight: 800;
+  color: #633d60;
+  letter-spacing: -1px;
+  margin-bottom: 8px;
+}
+
+header p {
+  color: #a0839b;
+  font-size: 15px;
+}
+
+/* SEARCH */
+
+.search-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 650px;
+  margin: 0 auto 30px;
+  padding: 10px;
+  background: #ffffff;
+  border: 1px solid #f6e7e9;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(120, 70, 100, 0.09);
+}
+
+.search-section input {
+  flex: 1;
+  min-width: 0;
+  padding: 15px 18px;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 15px;
+  color: #573d57;
+}
+
+.search-section input::placeholder {
+  color: #b9a6b7;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  padding: 11px 17px;
+  border-radius: 10px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: white;
+  background: linear-gradient(135deg, #e97870, #c65378);
+  box-shadow: 0 5px 13px rgba(198, 83, 120, 0.20);
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(198, 83, 120, 0.27);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ERROR */
+
+.error {
+  text-align: center;
+  color: #c83e57;
+  background: #fff0ef;
+  padding: 13px;
+  border-radius: 12px;
+  max-width: 650px;
+  margin: 15px auto;
+  font-weight: 600;
+}
+
+.app > p {
+  text-align: center;
+  color: #9b8297;
+  margin: 15px;
+}
+
+/* WEATHER CARD */
+
+.weather-card {
+  position: relative;
+  overflow: hidden;
+  max-width: 650px;
+  margin: 25px auto 35px;
+  padding: 35px 25px;
+  text-align: center;
+  color: white;
+  border-radius: 26px;
+  background:
+    radial-gradient(circle at 90% 10%, rgba(255,255,255,0.23), transparent 30%),
+    linear-gradient(135deg, #f49b78, #df6681 55%, #965b91);
+  box-shadow: 0 18px 40px rgba(174, 89, 116, 0.23);
+}
+
+.weather-card::before {
+  content: "";
+  position: absolute;
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.10);
+  top: -80px;
+  right: -55px;
+}
+
+.weather-card h2 {
+  position: relative;
+  font-family: 'Outfit', sans-serif;
+  font-size: 25px;
+  margin-bottom: 5px;
+}
+
+.weather-card img {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  filter: drop-shadow(0 5px 8px rgba(0,0,0,0.12));
+}
+
+.weather-card h1 {
+  position: relative;
+  font-family: 'Outfit', sans-serif;
+  font-size: 64px;
+  font-weight: 800;
+  margin: 5px 0 0;
+}
+
+/* WEATHER DESCRIPTION */
+
+.weather-card h3 {
+  position: relative;
+  text-transform: capitalize;
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff5f2;
+
+  /* Move description slightly down */
+  margin-top: 12px;
+  margin-bottom: 28px;
+
+  letter-spacing: 0.4px;
+}
+
+/* HUMIDITY AND WIND SPEED CARDS */
+
+.weather-card p {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 190px;
+  margin: 8px;
+  padding: 17px 23px;
+
+  border-radius: 17px;
+
+  background: rgba(255, 255, 255, 0.20);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+
+  color: #ffffff;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  box-shadow: 0 7px 18px rgba(91, 40, 85, 0.10);
+
+  transition: all 0.3s ease;
+}
+
+.weather-card p:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.30);
+  box-shadow: 0 10px 22px rgba(91, 40, 85, 0.16);
+}
+
+/* FAVOURITE BUTTON */
+
+.weather-card button {
+  display: block;
+  margin: 23px auto 0;
+  color: #a34f72;
+  background: white;
+  box-shadow: 0 6px 15px rgba(91, 40, 85, 0.12);
+  padding: 14px 25px;
+  border-radius: 12px;
+}
+
+.weather-card button:hover {
+  background: #fff0f0;
+  transform: translateY(-3px);
+}
+
+/* HISTORY AND FAVOURITES */
+
+.data-section {
+  margin-top: 25px;
+  padding: 25px;
+  border-radius: 21px;
+  background: rgba(255,255,255,0.88);
+  border: 1px solid #f6e8ed;
+  box-shadow: 0 10px 30px rgba(120, 70, 100, 0.07);
+}
+
+.data-section h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 22px;
+  color: #70466d;
+  margin-bottom: 18px;
+}
+
+.data-section > p {
+  color: #a18da0;
+  font-size: 14px;
+  padding: 10px 0;
+  text-align: center;
+}
+
+/* SECTION HEADING */
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.section-heading h2 {
+  margin-bottom: 0;
+}
+
+.section-heading button {
+  background: #d85e71;
+  box-shadow: none;
+}
+
+/* ITEMS */
+
+.history-item,
+.favourite-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 17px;
+  margin-top: 12px;
+  border: 1px solid #f2e5eb;
+  border-radius: 15px;
+  background: #fffaf8;
+  transition: all 0.25s ease;
+}
+
+.history-item:hover,
+.favourite-item:hover {
+  background: #fff0ed;
+  border-color: #f1cbd2;
+  transform: translateY(-2px);
+}
+
+.history-item h3,
+.favourite-item h3 {
+  color: #754d70;
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.history-item p {
+  color: #987f94;
+  font-size: 13px;
+  margin: 4px 0;
+  text-transform: capitalize;
+}
+
+.history-item small {
+  display: block;
+  color: #b29eaf;
+  font-size: 11px;
+  margin-top: 6px;
+}
+
+.history-item button,
+.favourite-item button {
+  margin: 3px;
+  padding: 9px 13px;
+  font-size: 12px;
+}
+
+.history-item button:last-child,
+.favourite-item button:last-child {
+  background: #d95e71;
+  box-shadow: none;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  padding: 25px 10px 5px;
+  margin-top: 25px;
+  color: #a58da2;
+  font-size: 13px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+  .app {
+    width: 94%;
+    padding: 30px 0;
+  }
+
+  header h1 {
+    font-size: 29px;
+  }
+
+  .search-section {
+    gap: 5px;
+    padding: 7px;
+  }
+
+  .search-section input {
+    padding: 12px 8px;
+    font-size: 13px;
+  }
+
+  .weather-card {
+    padding: 28px 15px;
+  }
+
+  .weather-card h1 {
+    font-size: 52px;
+  }
+
+  .weather-card h2 {
+    font-size: 21px;
+  }
+
+  .weather-card h3 {
+    font-size: 16px;
+    margin-top: 10px;
+    margin-bottom: 22px;
+  }
+
+  .weather-card p {
+    display: flex;
+    width: 90%;
+    min-width: unset;
+    margin: 10px auto;
+    padding: 14px 10px;
+    font-size: 14px;
+  }
+
+  .data-section {
+    padding: 17px;
+  }
+
+  .history-item,
+  .favourite-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* ================= AUTHENTICATION ================= */
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 35px;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 12px 40px rgba(70, 40, 70, 0.15);
+  text-align: center;
+}
+
+.auth-card h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.auth-subtitle {
+  margin-bottom: 25px;
+  color: #777;
+}
+
+.auth-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.auth-tabs button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #eee8f4;
+  color: #49354b;
+}
+
+.auth-tabs button.active {
+  background: #9273c8;
+  color: white;
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  outline: none;
+  font-size: 15px;
+}
+
+.auth-card input:focus {
+  border-color: #9273c8;
+}
+
+.auth-card form button {
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #9273c8;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.auth-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.auth-switch {
+  margin-top: 22px;
+  color: #666;
+}
+
+.auth-switch button {
+  border: none;
+  background: none;
+  color: #8060b5;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.success-message {
+  color: green;
+  font-size: 14px;
+}
+
+/* ================= USER HEADER ================= */
+
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.user-info button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 9px;
+  background: #9273c8;
+  color: white;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .auth-card {
+    padding: 25px 20px;
+  }
+
+  .main-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .user-info {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+/* ================= SECTION HEADINGS ================= */
+
+.history-section h2,
+.favourites-section h2,
+.search-history h2,
+.favourite-section h2 {
+  font-size: 23px;
+  font-weight: 800;
+  color: #49354b;
+  letter-spacing: 0.3px;
+  margin-bottom: 18px;
+}
+
+.history-section,
+.favourites-section,
+.search-history,
+.favourite-section {
+  padding: 22px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.75);
+  box-shadow: 0 6px 20px rgba(73, 53, 75, 0.08);
+}
+
+/* ================= AUTH PAGE SAME THEME ================= */
+
+.auth-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fff0e8, #f3e8f8, #ffe2dc);
+}
+
+.auth-card {
+  background: linear-gradient(145deg, #ffffff, #fff5f0);
+  border: 1px solid rgba(146, 115, 200, 0.18);
+  box-shadow: 0 12px 35px rgba(73, 53, 75, 0.12);
+}
+
+.auth-card h1 {
+  color: #49354b;
+  font-weight: 800;
+}
+
+.auth-card form button {
+  background: linear-gradient(135deg, #9273c8, #df8da9);
+  font-weight: 700;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.auth-card form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 18px rgba(146, 115, 200, 0.25);
+}
+
+/* ================= SEARCH PAGE THEME ================= */
+
+body {
+  background: linear-gradient(135deg, #fff0e8, #f3e8f8, #ffe2dc);
+  color: #49354b;
+}
+
+.main-container,
+.app-container,
+.dashboard-container {
+  background: transparent;
+}
+
+/* Common buttons */
+button {
+  transition: all 0.2s ease;
+}
+
+/* Search input */
+input:focus {
+  outline: none;
+  border-color: #9273c8;
+  box-shadow: 0 0 0 3px rgba(146, 115, 200, 0.12);
+}
+
+/* =====================================
+   SEARCH HISTORY - ATTRACTIVE DESIGN
+===================================== */
+
+.history-section,
+.search-history {
+  padding: 25px;
+  margin-top: 25px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 8px 25px rgba(73, 53, 75, 0.09);
+}
+
+.history-section h2,
+.search-history h2 {
+  font-size: 26px;
+  font-weight: 800;
+  color: #49354b;
+  margin-bottom: 22px;
+}
+
+/* Individual history item */
+.history-item {
+  padding: 20px 22px;
+  margin-bottom: 15px;
+  border-radius: 16px;
+  background: linear-gradient(120deg, #fff5f0, #f7effb);
+  border: 1px solid #eee1f2;
+  transition: 0.3s ease;
+}
+
+.history-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 18px rgba(73, 53, 75, 0.10);
+}
+
+/* City name */
+.history-item h3 {
+  font-size: 21px;
+  font-weight: 800;
+  color: #49354b;
+  margin-bottom: 10px;
+}
+
+/* Temperature */
+.history-item p {
+  font-size: 17px;
+  font-weight: 600;
+  color: #66536b;
+  line-height: 1.7;
+}
+
+/* Weather description */
+.history-item .weather-description {
+  font-size: 16px;
+  font-weight: 600;
+  color: #9273c8;
+  text-transform: capitalize;
+}
+
+/* Date and time */
+.history-item .history-date,
+.history-item small {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: #806d85;
+  margin-top: 12px;
+  letter-spacing: 0.2px;
+}
+
+/* History buttons */
+.history-item button {
+  padding: 10px 17px;
+  margin: 8px 8px 0 0;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #9273c8, #df8da9);
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.history-item button:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* Clear All */
+.history-section button,
+.search-history > button {
+  font-weight: 700;
+}
+
+/* =====================================
+   FAVOURITE CITIES
+===================================== */
+
+.favourites-section,
+.favourite-section {
+  padding: 25px;
+  margin-top: 25px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 8px 25px rgba(73, 53, 75, 0.09);
+}
+
+.favourites-section h2,
+.favourite-section h2 {
+  font-size: 26px;
+  font-weight: 800;
+  color: #49354b;
+  margin-bottom: 22px;
+}
+
+.favourite-item {
+  padding: 20px 22px;
+  margin-bottom: 15px;
+  border-radius: 16px;
+  background: linear-gradient(120deg, #fff5f0, #f7effb);
+  border: 1px solid #eee1f2;
+  transition: 0.3s ease;
+}
+
+.favourite-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 18px rgba(73, 53, 75, 0.10);
+}
+
+.favourite-item h3 {
+  font-size: 21px;
+  font-weight: 800;
+  color: #49354b;
+  margin-bottom: 15px;
+}
+
+.favourite-item button {
+  padding: 11px 18px;
+  margin: 5px 8px 0 0;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #9273c8, #df8da9);
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.favourite-item button:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .history-section,
+  .search-history,
+  .favourites-section,
+  .favourite-section {
+    padding: 16px;
+  }
+
+  .history-item h3,
+  .favourite-item h3 {
+    font-size: 19px;
+  }
+
+  .history-item p {
+    font-size: 15px;
+  }
+
+  .history-item .history-date,
+  .history-item small {
+    font-size: 13px;
+  }
+}
