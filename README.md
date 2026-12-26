@@ -1,16 +1,128 @@
-# React + Vite
+# 🌦️ Smart Weather Forecast
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A smart and user-friendly weather forecasting application that provides real-time weather information based on the searched city.
 
-Currently, two official plugins are available:
+## 📌 About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Smart Weather Forecast is a full-stack web application developed using React.js, Node.js, Express.js, and MongoDB. Users can search for cities and view current weather conditions. The application also provides user authentication, search history, and favourite cities.
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 🔐 User Registration and Login
+- 🌍 Search Weather by City
+- 🌡️ Real-Time Temperature and Weather Conditions
+- 💧 Humidity Information
+- 💨 Wind Speed Details
+- 🕒 Search History
+- ❤️ Add Cities to Favourites
+- 🗄️ MongoDB Database Integration
+- 🔑 JWT Authentication
 
-## Expanding the ESLint configuration
+## 🛠️ Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Frontend**
+- React.js
+- HTML
+- CSS
+- JavaScript
+
+**Backend**
+- Node.js
+- Express.js
+- MongoDB
+- JWT Authentication
+
+**API**
+- OpenWeatherMap API
+
+**Tools**
+- Visual Studio Code
+- Git and GitHub
+- Postman
+
+## 📂 Project Structure
+
+```text
+Smart-Weather-Forecast/
+│
+├── backend/
+│   ├── config/
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── server.js
+│   └── package.json
+│
+├── public/
+├── src/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── App.css
+│   └── main.jsx
+│
+├── .gitignore
+├── package.json
+└── README.md
+```
+
+## ⚙️ Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/jayasree-m-developer/Smart-Weather-Forecast.git
+```
+
+### 2. Install Frontend Dependencies
+
+```bash
+npm install
+```
+
+### 3. Install Backend Dependencies
+
+```bash
+cd backend
+npm install
+```
+
+### 4. Configure Environment Variables
+
+Create a `.env` file inside the backend folder.
+
+```env
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+WEATHER_API_KEY=your_openweathermap_api_key
+JWT_SECRET=your_secret_key
+```
+
+Replace the placeholder values with your actual credentials.
+
+### 5. Run the Application
+
+Start the backend using the start script configured in `backend/package.json`.
+
+Start the frontend from the project root:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+## 🔒 Security
+
+- Environment variables are stored in `.env`.
+- Sensitive credentials are excluded using `.gitignore`.
+- JWT is used for authentication.
+
+## 👩‍💻 Developer
+
+**Jayasree Mariappan**
+
+GitHub: [jayasree-m-developer](https://github.com/jayasree-m-developer)
+
+---
+
+⭐ If you find this project useful, feel free to explore the repository!
