@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import "./App.css";
 
-const API_URL = "/api";
+const API_URL = "https://smart-weather-forecast-sr8g.onrender.com/api";
 
 function App() {
   // Authentication states
