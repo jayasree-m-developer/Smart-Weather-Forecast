@@ -123,6 +123,14 @@ Open the local URL displayed in your terminal.
 
 GitHub: [jayasree-m-developer](https://github.com/jayasree-m-developer)
 
----
+## 🌐 Live Deployment
+
+**Frontend (Vercel):** https://vercel.com/shoppingapp1/smart-weather-forecast
+
+**Backend (Render):** https://smart-weather-forecast-sr8g.onrender.com
+
+## 💻 Source Code
+
+GitHub: https://github.com/jayasree-m-developer/Smart-Weather-Forecast
 
 
