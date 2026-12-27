@@ -572,9 +572,43 @@ function App() {
                 <p>{Math.round(item.temperature)}°C</p>
                 <p>{item.description}</p>
 
-                <small>
-                  {new Date(item.searchedAt).toLocaleString()}
-                </small>
+                {/* ATTRACTIVE DATE AND TIME */}
+                <div className="datetime-box">
+
+                  <span className="date-icon">📅</span>
+
+                  <div className="datetime-content">
+
+                    <span className="datetime-label">
+                      SEARCHED ON
+                    </span>
+
+                    <strong>
+                      {new Date(item.searchedAt).toLocaleDateString(
+                        "en-IN",
+                        {
+                          day: "2-digit",
+                          month: "short",
+                          year: "numeric"
+                        }
+                      )}
+                    </strong>
+
+                    <span className="datetime-time">
+                      🕒 {new Date(item.searchedAt).toLocaleTimeString(
+                        "en-IN",
+                        {
+                          hour: "2-digit",
+                          minute: "2-digit",
+                          hour12: true
+                        }
+                      )}
+                    </span>
+
+                  </div>
+
+                </div>
+
               </div>
 
               <div>
